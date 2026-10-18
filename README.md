@@ -20,6 +20,8 @@ Todo se programa desde cero en Python, con un bucle de pocas líneas que crece c
 
 Forma parte de la colección **IA en práctica**: libros prácticos de inteligencia artificial con experimentos propios, un cuaderno y un vídeo en cada capítulo.
 
+> *Prefer English?* The English edition, **Agents I: Foundations**, is in the [`en/` folder](./en/).
+
 ---
 
 ## Capítulos
